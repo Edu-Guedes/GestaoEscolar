@@ -1,0 +1,93 @@
+/* ===== NOVO ===== */
+
+.novo-container{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 70vh;
+}
+
+.form-card{
+    background-color: white;
+
+    width: 500px;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.form-card h1{
+    text-align: center;
+
+    color: #006633;
+
+    margin-bottom: 30px;
+}
+
+/* ===== CAMPOS ===== */
+
+.campo{
+    margin-bottom: 20px;
+}
+
+.campo label{
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #006633;
+}
+
+.campo input{
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+}
+
+.campo input:focus{
+    outline: none;
+
+    border-color: #009c3b;
+}
+
+/* ===== BOTÃO ===== */
+
+.form-card button{
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #009c3b;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.form-card button:hover{
+    background-color: #006633;
+}

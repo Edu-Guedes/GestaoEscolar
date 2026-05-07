@@ -1,0 +1,63 @@
+/* ===== HOME ===== */
+
+.home-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 70vh;
+}
+
+.home-card{
+    background-color: white;
+
+    width: 600px;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.home-card h1{
+    color: #006633;
+
+    margin-bottom: 20px;
+
+    font-size: 36px;
+}
+
+.home-card p{
+    font-size: 18px;
+
+    color: #555;
+
+    margin-bottom: 30px;
+
+    line-height: 1.6;
+}
+
+.home-card button{
+    background-color: #009c3b;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    font-size: 16px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.home-card button:hover{
+    background-color: #006633;
+}

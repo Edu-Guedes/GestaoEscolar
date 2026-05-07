@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Novo Aluno
+{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'alunos/css/novo.css' %}">
+
+<div class="novo-container">
+
+    <div class="form-card">
+
+        <h1>Cadastrar Aluno</h1>
+
+        <form method="post">
+
+            {% csrf_token %}
+
+            <div class="campo">
+
+                <label for="nome">Nome</label>
+
+                <input 
+                    type="text" 
+                    id="nome" 
+                    name="nome"
+                    placeholder="Digite o nome do aluno"
+                >
+
+            </div>
+
+            <div class="campo">
+
+                <label for="matricula">Matrícula</label>
+
+                <input 
+                    type="text" 
+                    id="matricula" 
+                    name="matricula"
+                    placeholder="Digite a matrícula"
+                >
+
+            </div>
+
+            <div class="campo">
+
+                <label for="curso">Curso</label>
+
+                <input 
+                    type="text" 
+                    id="curso" 
+                    name="curso"
+                    placeholder="Digite o curso"
+                >
+
+            </div>
+
+            <button type="submit">
+                Salvar
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

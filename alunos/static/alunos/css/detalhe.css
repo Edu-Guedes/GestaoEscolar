@@ -1,0 +1,77 @@
+/* ===== DETALHE ===== */
+
+.detalhe-container{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 70vh;
+}
+
+.perfil-card{
+    background-color: white;
+
+    width: 450px;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.perfil-card img{
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+
+    border: 4px solid #006633;
+}
+
+.perfil-card h1{
+    color: #006633;
+
+    margin-bottom: 25px;
+}
+
+.perfil-card p{
+    font-size: 18px;
+
+    margin-bottom: 15px;
+
+    color: #444;
+}
+
+.perfil-card strong{
+    color: #006633;
+}
+
+.perfil-card button{
+    margin-top: 20px;
+
+    background-color: #009c3b;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.perfil-card button:hover{
+    background-color: #006633;
+}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Detalhes do Aluno
+{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'alunos/css/detalhe.css' %}">
+
+<div class="detalhe-container">
+
+    <div class="perfil-card">
+        
+        <h1>João Silva</h1>
+
+        <p>
+            <strong>Matrícula:</strong> 2026001
+        </p>
+
+        <p>
+            <strong>Curso:</strong> Informática
+        </p>
+
+        <p>
+            <strong>Email:</strong> joao@email.com
+        </p>
+
+        <p>
+            <strong>Telefone:</strong> (84) 99999-9999
+        </p>
+
+        <a href="{% url 'alunos:lista' %}">
+            <button>Voltar</button>
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
